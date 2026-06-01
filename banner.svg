@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f0f"/>
+      <stop offset="100%" style="stop-color:#1a1a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35"/>
+      <stop offset="100%" style="stop-color:#f7c59f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="300" fill="url(#bg)"/>
+
+  <!-- Grid lines -->
+  <g opacity="0.06" stroke="#ff6b35" stroke-width="0.5">
+    <line x1="0" y1="60" x2="900" y2="60"/>
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="180" x2="900" y2="180"/>
+    <line x1="0" y1="240" x2="900" y2="240"/>
+    <line x1="150" y1="0" x2="150" y2="300"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="450" y1="0" x2="450" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="750" y1="0" x2="750" y2="300"/>
+  </g>
+
+  <!-- Decorative circle background -->
+  <circle cx="720" cy="150" r="160" fill="none" stroke="#ff6b35" stroke-width="0.5" opacity="0.15"/>
+  <circle cx="720" cy="150" r="120" fill="none" stroke="#ff6b35" stroke-width="0.5" opacity="0.1"/>
+  <circle cx="720" cy="150" r="80" fill="none" stroke="#ff6b35" stroke-width="0.3" opacity="0.08"/>
+
+  <!-- Cart icon on right -->
+  <g transform="translate(680, 110)" opacity="0.18" fill="none" stroke="#ff6b35" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="25" cy="75" r="6"/>
+    <circle cx="65" cy="75" r="6"/>
+    <path d="M0 0 L10 0 L25 55 L60 55 L75 15 L15 15"/>
+  </g>
+
+  <!-- Orange accent line -->
+  <rect x="60" y="90" width="4" height="120" fill="url(#accent)" rx="2"/>
+
+  <!-- STORE-X title -->
+  <text x="85" y="155" font-family="'Courier New', monospace" font-size="72" font-weight="900" fill="url(#accent)" filter="url(#glow)" letter-spacing="-2">STORE-X</text>
+
+  <!-- Subtitle -->
+  <text x="87" y="190" font-family="'Courier New', monospace" font-size="16" fill="#ffffff" opacity="0.55" letter-spacing="4">MODERN eCOMMERCE PLATFORM</text>
+
+  <!-- Bottom accent line -->
+  <rect x="60" y="215" width="300" height="1" fill="url(#line)"/>
+
+  <!-- Tags -->
+  <g font-family="'Courier New', monospace" font-size="12" fill="#ff6b35" opacity="0.8">
+    <text x="87" y="245">TypeScript</text>
+    <text x="87" y="263">⚡ Fast  •  🔒 Secure  •  📱 Responsive</text>
+  </g>
+
+  <!-- Top-right label -->
+  <text x="820" y="30" font-family="'Courier New', monospace" font-size="11" fill="#ff6b35" opacity="0.4" text-anchor="middle">v1.0</text>
+</svg>
